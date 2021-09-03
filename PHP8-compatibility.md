@@ -24,12 +24,13 @@ make install
 ## Integrate with PHP8 docker
 - Add config for dockerfile
 ```
-RUN wget https://github.com/NaufalFakhriKaskus/pecl-mogilefs.git && \ 
-cd pecl-mogilefs && \
-phpize && \
-./configure && \
-make install && \
-docker-php-ext-enable mogilefs
+RUN git clone git@github.com:NaufalFakhriKaskus/pecl-mogilefs.git \
+&& cd pecl-mogilefs \
+&& phpize \
+&& ./configure \
+&& make install \
+&& docker-php-ext-enable mogilefs \
+&& cd .. && rm -rf pecl-mogilefs
 ```
 - Run `docker-compose up -d`
 
