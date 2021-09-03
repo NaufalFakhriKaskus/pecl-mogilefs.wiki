@@ -24,7 +24,7 @@ make install
 ## Integrate with PHP8 docker
 - Add config for dockerfile
 ```
-RUN git clone git@github.com:NaufalFakhriKaskus/pecl-mogilefs.git \
+RUN git clone https://github.com/NaufalFakhriKaskus/pecl-mogilefs.git \
 && cd pecl-mogilefs \
 && phpize \
 && ./configure \
